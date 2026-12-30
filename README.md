@@ -5,9 +5,13 @@
          
          
          
-         #                  —    " 𝓗𝓮'𝓼 𝓶𝔂 𝓫𝓻𝓸𝓽𝓱𝓮𝓻 ! :) " ⚡︎
-
-
+         #                  —    " 𝓗𝓮'𝓼 𝓶𝔂 𝓫𝓻𝓸𝓽𝓱𝓮𝓻 ! :) " ⚡︎         . :
+                                  
+                                     
+                                     Thor odinson
+                                 
+                                    
+                                    God of thunder 
       
 <img width="1696" height="2048" alt="1000062299" src="https://github.com/user-attachments/assets/7b4f053a-9d75-44c9-a9dd-2a4ddf7ca95d" />
 <img width="1500" height="500" alt="1000062305" src="https://github.com/user-attachments/assets/980045df-d0e5-47c3-913a-3f583020acfa" /><img width="480" 
